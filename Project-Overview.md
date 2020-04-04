@@ -27,7 +27,7 @@ TBD: Modify the content below:
 
 Buildroot or Yocto Repository will be hosted at [TBD]
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application Xcode will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
@@ -36,11 +36,11 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-Suraj Thite(RPi Client-1)
+_Suraj Thite(RPi Client-1)_
 
-Sankalp Pund(RPi Client -2)
+_Sankalp Pund(RPi Client -2)_
 
-Saket Penurkar(Rpi Server)
+_Saket Penurkar(Rpi Server)_
 
 # Schedule Page
 Project Schedule Page : https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page
