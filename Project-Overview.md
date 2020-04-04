@@ -2,6 +2,10 @@
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
+# Project Goals and Motivation
+
+TBD: Add your project overview, including goals and motivation.
+Include at least one block diagram showing all hardware components and interactions.
 
 # Target Build System
 Buildroot is implemented as bring-up tool in order to manage kernel, toolchain and packages for this project.
