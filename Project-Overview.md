@@ -36,8 +36,10 @@ TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-Suraj Thite(RPi Client-1) 
+Suraj Thite(RPi Client-1)
+
 Sankalp Pund(RPi Client -2)
+
 Saket Penurkar(Rpi Server)
 
 # Schedule Page
