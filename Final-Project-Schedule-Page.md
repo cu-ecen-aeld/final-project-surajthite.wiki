@@ -17,6 +17,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_check_mark:  | Suraj              | [Build Environment Setup for RPi-Client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/1#issue-594095012 |
+| Sprint 1     | :heavy_check_mark:  | Suraj              | [Build Environment Setup for RPi-Client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/1#issue-594095012) |
 | Sprint 1     | :heavy_check_mark:  | Sankalp            | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
 | Sprint 1     | :heavy_check_mark:  | Saket              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
