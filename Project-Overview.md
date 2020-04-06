@@ -57,7 +57,7 @@ The  new content which we plan to cover with our assignment are as follows:
 4. Setting up of apache based httpd web-server on the server side to host real time data.
 
 # Shared Material
-Currently we are not sharing any material with the class but we plan to share with the class in the future.
+Currently we are not sharing any material with the class but we plan to share with the class in the future.We wish to share wireless support on buildroot and webhosting done in later stages with the class. 
 
 # Source Code Organization
 
