@@ -79,12 +79,15 @@ We request 1 additional repository for application packages for client and serve
 ## Team project members:
 
 Suraj Thite(RPi Client-1)
+
 Role: Setting up of buildroot, transmitting data over mqtt over wifi network and interfacing of temperature sensor.
 
 Sankalp Pund(RPi Client -2)
+
 Role: Setting up of buildroot,transmitting data over mqtt over wifi network and interfacing of heart-rate sensor.
 
 Saket Penurkar(Rpi Server)
+
 Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded technology.
 
 # Schedule Page
