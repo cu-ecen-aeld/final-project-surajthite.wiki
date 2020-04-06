@@ -5,8 +5,11 @@ Include at least one block diagram showing all hardware components and interacti
 # Project Goals and Motivation
 
 In the Advanced Embedded Software Design (AESD) course, we have learned about the fundamentals of embedded operating systems including a working understanding of how to configure and deploy a Linux based Embedded System. The course has covered various other important embedded specific topics such as Bash scripting, socket communication, concurrent software for embedded systems, POSIX API’s, linked list, multithreading, Linux device driver, Inter-thread and Inter-processes communication, Linux build systems such as Buildroot and Yocto, Configure, build and deploy the Linux kernel from source.
+
 Our goal for this final project is to explore and implement the concepts learned in the AESD course and design a Linux based embedded system application. Our goal for this project is to design a Remote Health Monitoring system which comes out to be a very crucial Internet of things application in today’s pandemic situation.
-The basic overview is that project is having a raspberry-pi board which acts as a server and the other two raspberry-pi boards are two different clients. One of the clients is interfaced with a temperature sensor and another client is interfaced with the heart rate monitor sensor. The data from both the sensors from the client side is communicated to the server using WIFI. The server logs and segregates the data and hosts the same on apache webserver for accessing the data through the Internet.
+
+The basic overview is that project is having a raspberry-pi board that acts as a server and the other two raspberry-pi boards are two different clients. One of the clients is interfaced with a temperature sensor and another client is interfaced with the heart rate monitor sensor. The data from both the sensors from the client-side is communicated to the server using WIFI. The server logs and segregates the data and hosts the same on apache webserver for accessing the data through the Internet.
+
 
 
 TBD: Add your project overview, including goals and motivation.
