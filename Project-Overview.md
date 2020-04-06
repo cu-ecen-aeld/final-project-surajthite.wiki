@@ -13,7 +13,6 @@ Motivation: The motivation for remote health monitoring system is that, with the
 ![](https://github.com/cu-ecen-5013/final-project-surajthite/blob/master/wiki_images/Hosp_View.png)
 
 
-
 ![](https://github.com/cu-ecen-5013/final-project-surajthite/blob/master/wiki_images/Project%20Overview.png)
 
 
