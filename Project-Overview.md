@@ -24,7 +24,7 @@ Three  Raspberry Pi 3B+ has been chosen as target hardware platform in order to 
 3 Raspberry Pi B+ has been borrowed by the team from the ECEN department for implementation of this project. 
 In addition to the above mentioned boards , the below sensors are used for interfacing with the Raspberry Pi - Clients.
 1. TMP102 Sensor ( Temperature sensor).
-2. Heart Rate Monitoring Sensor.
+2. AD8232 Heart Rate Monitoring Sensor.
 
 # Open Source Projects Used
 
@@ -59,11 +59,17 @@ TBD: Detail any portion of the project leveraged from other coursework or using 
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+[Project Overview Wiki Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Overview)
 
-Application Xcode will be hosted in in a repository at [TBD]
+[Project Schedule Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page)
 
-We request X additional repositories for application Y and Z.
+[Saket's Repository - Buildroot(Server)](https://github.com/cu-ecen-5013/final-project-SaketPenurkar)
+
+[Suraj's Repository - Buildroot(Client-1)](https://github.com/cu-ecen-5013/final-project-surajthite)
+
+[Sankalp's Repository - Buildroot(Client-2)](https://github.com/cu-ecen-5013/final-project-Sankalppund)
+
+We request 1 additional repository for application packages for client and server.
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
