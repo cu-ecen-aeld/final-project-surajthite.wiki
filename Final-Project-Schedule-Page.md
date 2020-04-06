@@ -20,4 +20,5 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Suraj              | [Build Environment Setup for RPi-Client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/1#issue-594095012) |
 |     | :red_circle:  | Suraj              | [Network Connectivity between server and client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/3#issue-594799297) |
 | Sprint 1     | :heavy_plus_sign:  | Sankalp            | [Build Environment Setup for RPi-Client 2](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issue-594802799) |
-| Sprint 1     | :red_circle:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issue-594390094) |
+| Sprint 1     | :heavy_check_mark:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issue-594390094) |
+|              | :red_circle:  | Saket              | [Bringing up wifi and Server build](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues) |
