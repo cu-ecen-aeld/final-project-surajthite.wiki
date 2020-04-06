@@ -20,11 +20,30 @@ In addition to the above mentioned boards , the below sensors are used for inter
 
 # Open Source Projects Used
 
+The below mentioned Open Source Projects are used  : 
+
+1. Buildroot
+2. rpi-wifi-firmware
+3. apache
+4. mosquitto
+5. wpa_suppicant
+
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
+
+The below mentioned previously discussed content are as follows: 
+
+1. Buildroot.
+2. Syslog functionality.
+3. Custom package development. 
+4. Configuration of  init scripts and creating daemon processes at startup.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+The  new content which we plan to cover with our assignment are as follows: 
+1. Setting up of wifi interface on Raspberry pi using buildroot. 
+2. Communication between server and client using mosquitto. 
+3. Interfacing of sensors over the Client Raspberry Pi using wiringpi ,i2c-tools package. 
+4. Setting up of apache based httpd web-server on the server side to host real time data.
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
@@ -44,10 +63,13 @@ TBD: Fill in this section for group projects, delete it for individual projects
 ## Team project members:
 
 _Suraj Thite(RPi Client-1)_
+_Role: Setting up of buildroot, transmitting data over mqtt over wifi network and interfacing of temperature sensor._
 
 _Sankalp Pund(RPi Client -2)_
+_Role: Setting up of buildroot,transmitting data over mqtt over wifi network and interfacing of heart-rate sensor._
 
 _Saket Penurkar(Rpi Server)_
+_Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded technology._
 
 # Schedule Page
 Project Schedule Page : https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page
