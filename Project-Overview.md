@@ -39,6 +39,7 @@ The below mentioned previously discussed content are as follows:
 2. Syslog functionality.
 3. Custom package development. 
 4. Configuration of  init scripts and creating daemon processes at startup.
+5. Timers
 
 # New Content
 
@@ -49,10 +50,9 @@ The  new content which we plan to cover with our assignment are as follows:
 4. Setting up of apache based httpd web-server on the server side to host real time data.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+Currently we are not sharing any material with the class but we plan to share with the class in the future.
 
 # Source Code Organization
-TBD: Modify the content below:
 
 [Project Overview Wiki Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Overview)
 
@@ -67,18 +67,17 @@ TBD: Modify the content below:
 We request 1 additional repository for application packages for client and server.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
 
-_Suraj Thite(RPi Client-1)_
-_Role: Setting up of buildroot, transmitting data over mqtt over wifi network and interfacing of temperature sensor._
+Suraj Thite(RPi Client-1)
+Role: Setting up of buildroot, transmitting data over mqtt over wifi network and interfacing of temperature sensor.
 
-_Sankalp Pund(RPi Client -2)_
-_Role: Setting up of buildroot,transmitting data over mqtt over wifi network and interfacing of heart-rate sensor._
+Sankalp Pund(RPi Client -2)
+Role: Setting up of buildroot,transmitting data over mqtt over wifi network and interfacing of heart-rate sensor.
 
-_Saket Penurkar(Rpi Server)_
-_Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded technology._
+Saket Penurkar(Rpi Server)
+Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded technology.
 
 # Schedule Page
 Project Schedule Page : https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page
