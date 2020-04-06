@@ -10,10 +10,7 @@ Our goal for this final project is to explore and implement the concepts learned
 
 The basic overview is that project is having a raspberry-pi board that acts as a server and the other two raspberry-pi boards are two different clients. One of the clients is interfaced with a temperature sensor and another client is interfaced with the heart rate monitor sensor. The data from both the sensors from the client-side is communicated to the server using WIFI. The server logs and segregates the data and hosts the same on apache webserver for accessing the data through the Internet.
 
-
-
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+Motivation: The motivation for remote health monitoring system is that, with the current pandemic situation which our world is facing right now because of COVID-19, Many of the coronavirus affected patients need to be monitored continuously for various parameters such body temperature, heart rate etc. The medical experts such as doctors and nurses cannot monitor the same continuously since it has higher chances of getting exposed to this deadly virus. To reduce the spread of disease and monitor the patients efficiently we are proposing the remote health monitoring system.
 
 # Target Build System
 Buildroot is implemented as bring-up tool in order to manage kernel, toolchain and packages for this project.
