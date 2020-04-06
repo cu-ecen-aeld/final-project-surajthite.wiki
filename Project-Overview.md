@@ -11,10 +11,10 @@ The basic overview is that project is having a raspberry-pi board that acts as a
 Motivation: The motivation for remote health monitoring system is that, with the current pandemic situation which our world is facing right now because of COVID-19, Many of the coronavirus affected patients need to be monitored continuously for various parameters such body temperature, heart rate etc. The medical experts such as doctors and nurses cannot monitor the same continuously since it has higher chances of getting exposed to this deadly virus. To reduce the spread of disease and monitor the patients efficiently we are proposing the remote health monitoring system.
 
 ![](https://github.com/cu-ecen-5013/final-project-surajthite/blob/master/wiki_images/Hosp_View.png)
-
+As per above block diagram which shows prototype of a project where all patients who are being monitored are in intensive care unit (ICU) and each patient is equipped with temperature and heart rate monitor sensor. The temperature and heart rate data from each patient is transmitted to server through WIFI. The server then hosts all the data to a webserver from where data can be accessed through internet by all health officials such as doctors.
 
 ![](https://github.com/cu-ecen-5013/final-project-surajthite/blob/master/wiki_images/Project%20Overview.png)
-
+As per above block diagram, Client 1 which is Raspberry-pi 3 B+ module is interfaced with TMP102 temperature sensor using I2C protocol, Client 2 which is also Raspberry-pi 3 B+ module is interfaced with heart rate monitor MAX30102 using I2C protocol. All the data from client is communicated to a server which is Raspberry-pi 3 B+ module through WIFI which eventually hosts all the data to webserver.
 
 # Target Build System
 Buildroot is implemented as bring-up tool in order to manage kernel, toolchain and packages for this project.
