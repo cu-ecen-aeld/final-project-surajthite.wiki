@@ -1,5 +1,5 @@
 # Overview
-Linux based Remote Health Monitoring System 
+This project aims at using Linux based machine for Remote Health Monitoring System in hospitals. 
 # Project Goals and Motivation
 
 In the Advanced Embedded Software Design (AESD) course, we have learned about the fundamentals of embedded operating systems including a working understanding of how to configure and deploy a Linux based Embedded System. The course has covered various other important embedded specific topics such as Bash scripting, socket communication, concurrent software for embedded systems, POSIX API’s, linked list, multithreading, Linux device driver, Inter-thread and Inter-processes communication, Linux build systems such as Buildroot and Yocto, Configure, build and deploy the Linux kernel from source.
