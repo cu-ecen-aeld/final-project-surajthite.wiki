@@ -26,7 +26,7 @@ Three  Raspberry Pi 3B+ has been chosen as target hardware platform in order to 
 3 Raspberry Pi B+ has been borrowed by the team from the ECEN department for implementation of this project. 
 In addition to the above mentioned boards , the below sensors are used for interfacing with the Raspberry Pi - Clients.
 1. TMP102 Sensor ( Temperature sensor).
-2. AD8232 Heart Rate Monitoring Sensor.
+2. MAX30102 Heart Rate Monitoring Sensor.
 
 # Open Source Projects Used
 
