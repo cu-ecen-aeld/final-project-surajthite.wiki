@@ -80,11 +80,11 @@ We request 1 additional repository for application packages for client and serve
 
 Suraj Thite  (RPi Client-1)
 
-Role: Setting up of buildroot, transmitting data over mqtt over wifi network and interfacing of temperature sensor.
+Role: Setting up of buildroot, Setting up of wifi network (for all raspberry pi's) and data acquisition of temperature sensor.
 
 Sankalp Pund  (RPi Client -2)
 
-Role: Setting up of buildroot,transmitting data over mqtt over wifi network and interfacing of heart-rate sensor.
+Role: Data acquisition of pulse oximeter sensor , logging of the data at client side and and transmission of both sensor data payload over mqtt.  
 
 Saket Penurkar  (Rpi Server)
 
