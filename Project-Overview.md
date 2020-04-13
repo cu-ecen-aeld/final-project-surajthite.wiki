@@ -72,7 +72,7 @@ Currently we are not sharing any material with the class but we plan to share wi
 
 [Sankalp's Repository - Buildroot(Client-2)](https://github.com/cu-ecen-5013/final-project-Sankalppund)
 
-We request 1 additional repository for application packages for client and server.
+[Application's Source Repository ](https://github.com/cu-ecen-5013/s20-remote-health-monitoring) 
 
 # Group Overview
 
