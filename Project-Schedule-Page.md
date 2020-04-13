@@ -20,7 +20,10 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Suraj              | [Build Environment Setup for RPi-Client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/5#issue-598620432) |
 |   | :heavy_check_mark: | Suraj              | [Network Connectivity between server and client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/5#issuecomment-612714739) |
 |   | :heavy_check_mark: | Suraj              | [Connecting TMP102 sensor](https://github.com/cu-ecen-5013/final-project-surajthite/issues/4#issuecomment-612632370) |
-| Sprint 1     | :heavy_plus_sign:  | Sankalp            | [Build Environment Setup for RPi-Client 2](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issue-594802799) |
+| Sprint 1     | :heavy_check_mark:  | Sankalp            | [Build Environment Setup for RPi-Client 2](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issue-594802799) |
+|              | :heavy_check_mark:  | Sankalp            | [Installation of supporting packages for this project along with their dependencies.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issue-594802799) |
+|              | :heavy_check_mark:  | Sankalp            | [Setup WIFI connectivity on raspberry-pi.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issuecomment-609566253) |
+|              | :heavy_check_mark:  | Sankalp            | [Installation of I2C tools and driver.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issuecomment-612732096) |
 | Sprint 1     | :heavy_check_mark:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issuecomment-609556303) |
 |              | :heavy_check_mark:  | Saket              | [Bringing up wifi and Server build](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/2#issuecomment-612742070) |
 | Sprint 2     | :heavy_plus_sign:  | Suraj              | [Timestamp the temperature, log and demonize the process](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
