@@ -6,7 +6,7 @@ In the Advanced Embedded Software Design (AESD) course, we have learned about th
 
 **Goal**: Our goal for this final project is to explore and implement the concepts learned in the AESD course and design a Linux based embedded system application. Our goal for this project is to design a Remote Health Monitoring system which comes out to be a very crucial Internet of things application in today’s pandemic situation.
 
-The basic overview is that project is having a raspberry-pi board that acts as a server and the other two raspberry-pi boards are two different clients. One of the clients is interfaced with a temperature sensor and another client is interfaced with the heart rate monitor sensor. The data from both the sensors from the client-side is communicated to the server using WIFI. The server logs and segregates the data and hosts the same on apache webserver for accessing the data through the Internet.
+The basic overview is that project is having a raspberry-pi board that acts as a server and the other two raspberry-pi boards are two different clients. One of the clients is interfaced with a temperature sensor and another client is interfaced with the heart rate monitor sensor. The data from both the sensors from the client-side is communicated to the server using WIFI. The server logs and segregates the data and hosts the same on NGINX web server for accessing the data through the Internet.
 
 **Motivation**: The motivation for remote health monitoring system is that, with the current pandemic situation which our world is facing right now because of COVID-19, Many of the coronavirus affected patients need to be monitored continuously for various parameters such body temperature, heart rate etc. The medical experts such as doctors and nurses cannot monitor the same continuously since it has higher chances of getting exposed to this deadly virus. To reduce the spread of disease and monitor the patients efficiently we are proposing the remote health monitoring system.
 
@@ -55,7 +55,7 @@ The  new content which we plan to cover with our assignment are as follows:
 1. Setting up of wifi interface on Raspberry pi using buildroot. 
 2. Communication between server and client using mosquitto. 
 3. Interfacing of sensors over the Client Raspberry Pi using wiringpi ,i2c-tools package. 
-4. Setting up of apache based httpd web-server on the server side to host real time data.
+4. Setting up of NGINX based httpd web-server on the server side to host real time data.
 
 # Shared Material
 Currently we are not sharing any material with the class (no material being used from previous courses) but we plan to share with the class in the future (By chance if we use any material from previous classes, will share here).
