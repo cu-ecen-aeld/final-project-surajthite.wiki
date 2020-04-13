@@ -21,7 +21,7 @@ Please use these status icons for the status column:
 |   | :heavy_check_mark: | Suraj              | [Network Connectivity between server and client](https://github.com/cu-ecen-5013/final-project-surajthite/issues/5#issuecomment-612714739) |
 |   | :heavy_check_mark: | Suraj              | [Connecting TMP102 sensor](https://github.com/cu-ecen-5013/final-project-surajthite/issues/4#issuecomment-612632370) |
 | Sprint 1     | :heavy_plus_sign:  | Sankalp            | [Build Environment Setup for RPi-Client 2](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issue-594802799) |
-| Sprint 1     | :heavy_check_mark:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issue-594390094) |
+| Sprint 1     | :heavy_check_mark:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issuecomment-609556303) |
 |              | :heavy_check_mark:  | Saket              | [Bringing up wifi and Server build](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues) |
 | Sprint 2     | :heavy_plus_sign:  | Suraj              | [Timestamp the temperature, log and demonize the process](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
 | Sprint 2     | :heavy_plus_sign:  | Saket              | [MQTT Application Development](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3) |
