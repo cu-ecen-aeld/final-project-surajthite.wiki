@@ -48,7 +48,7 @@ The below mentioned previously discussed content are as follows:
 3. Custom package development. 
 4. Configuration of  init scripts and creating daemon processes at startup.
 5. Timers
-
+6. i2c-tools
 # New Content
 
 The  new content which we plan to cover with our assignment are as follows: 
