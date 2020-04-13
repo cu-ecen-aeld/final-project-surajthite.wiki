@@ -64,7 +64,7 @@ Currently we are not sharing any material with the class (no material being used
 
 [Project Overview Wiki Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Overview)
 
-[Project Schedule Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page)
+[Project Schedule Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Schedule-Page)
 
 [Saket's Repository - Buildroot(Server)](https://github.com/cu-ecen-5013/final-project-SaketPenurkar)
 
