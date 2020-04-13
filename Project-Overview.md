@@ -35,7 +35,7 @@ The below mentioned Open Source Projects are used  :
 
 1. Buildroot
 2. rpi-wifi-firmware
-3. apache
+3. NGINX Server (earlier Apache)
 4. mosquitto
 5. wpa_suppicant
 
@@ -58,7 +58,7 @@ The  new content which we plan to cover with our assignment are as follows:
 4. Setting up of apache based httpd web-server on the server side to host real time data.
 
 # Shared Material
-Currently we are not sharing any material with the class but we plan to share with the class in the future.We wish to share wireless support on buildroot and webhosting done in later stages with the class. 
+Currently we are not sharing any material with the class (no material being used from previous courses) but we plan to share with the class in the future (By chance if we use any material from previous classes, will share here).
 
 # Source Code Organization
 
@@ -88,7 +88,7 @@ Role: Data acquisition of pulse oximeter sensor , logging of the data at client 
 
 Saket Penurkar  (Rpi Server)
 
-Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded technology.
+Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded application.
 
 # Schedule Page
 Project Schedule Page : https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Final-Project-Schedule-Page
