@@ -26,8 +26,10 @@ Please use these status icons for the status column:
 |              | :heavy_check_mark:  | Sankalp            | [Installation of I2C tools and driver.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/1#issuecomment-612732096) |
 | Sprint 1     | :heavy_check_mark:  | Saket              | [Buildroot Setup for RPi Server](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/1#issuecomment-609556303) |
 |              | :heavy_check_mark:  | Saket              | [Bringing up wifi and Server build](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/2#issuecomment-612742070) |
-| Sprint 2     | :heavy_plus_sign:  | Suraj              | [Timestamp the temperature, log and demonize the process](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
+| Sprint 2     |  :heavy_check_mark:   | Suraj              | [Timestamp the temperature, log and demonize the process](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
 | Sprint 2     | :heavy_plus_sign:  | Sankalp             | [C based application development for MAX30102 heart rate monitor sensor.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/2#issue-598670785) |
 |              | :heavy_plus_sign:  | Sankalp             | [Client-side MQTT application development.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/2#issue-598670785) |
 | Sprint 2     | :heavy_plus_sign:  | Saket              | [MQTT Application Development](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3) |
 |              | :heavy_plus_sign:  | Saket              | [Web Server Application](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3) |
+| Sprint 3     |  :heavy_plus_sign:   | Suraj              | [Integration of sensor binary with mqtt  python script](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
+|     |  :heavy_plus_sign:   | Suraj              | [Build Up a backup in case of network failure](https://github.com/cu-ecen-5013/final-project-surajthite/issues/6#issue-598651771) |
