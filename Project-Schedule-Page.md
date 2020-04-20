@@ -32,5 +32,5 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_plus_sign:  | Saket              | [MQTT Application Development](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3) |
 |              | :heavy_plus_sign:  | Saket              | [Web Server Application](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3) |
 | Sprint 3     |  :heavy_plus_sign:   | Suraj              | [Integration of sensor binary with mqtt  python script](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
-|     |  :heavy_plus_sign:   | Suraj              | [Build Up a backup in case of network failure](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
+|     |  :heavy_plus_sign:   | Suraj              | [Build up a backup file in case of network failure](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
 |     |  :heavy_plus_sign:   | Suraj              | [Run POST test on startup](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
