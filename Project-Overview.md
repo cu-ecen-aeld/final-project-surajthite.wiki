@@ -80,7 +80,7 @@ Currently we are not sharing any material with the class (no material being used
 
 Suraj Thite  (RPi Client-1)
 
-Role: Setting up of buildroot, Setting up of wifi network (for all raspberry pi's) and data acquisition of temperature sensor, Building up a POST test , Developing alternative for Network Failure.
+Role: Setting up of buildroot, Setting up of wifi network (for all raspberry pi's) and data acquisition of temperature sensor, Building up a POST test , Developing alternative for Network Failure (backup).
 
 Sankalp Pund  (RPi Client -2)
 
