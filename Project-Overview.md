@@ -35,7 +35,7 @@ The below mentioned Open Source Projects are used  :
 
 1. Buildroot
 2. rpi-wifi-firmware
-3. NGINX Server (earlier Apache)
+3. NGINX Server
 4. mosquitto
 5. wpa_suppicant
 
