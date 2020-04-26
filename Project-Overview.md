@@ -84,11 +84,11 @@ Role: Setting up of buildroot, Setting up of wifi network (for all raspberry pi'
 
 Sankalp Pund  (RPi Client -2)
 
-Role: Data acquisition of pulse oximeter sensor , logging of the data at client side and and transmission of both sensor data payload over mqtt.  
+Role: Data acquisition of  DH11 Humidity Sensor sensor , logging of the data at client side and and transmission of both sensor data payload over mqtt.  
 
 Saket Penurkar  (Rpi Server)
 
-Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web implementing multi threaded application.
+Role: Setting up of buildroot,receiving data over mqtt from both clients over wifi network and hosting data received from the clients over the web based application.
 
 # Schedule Page
 Project Schedule Page : [Schedule Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Schedule-Page)
