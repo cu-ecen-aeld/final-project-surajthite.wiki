@@ -59,7 +59,7 @@ The  new content which we plan to cover with our assignment are as follows:
 
 # Shared Material
 
-We are utilizing the below mentioned shared resources: 
+We are utilizing the below mentioned shared resources from previous class: 
 
 [Setting up Buildroot for raspberry pi ](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 
