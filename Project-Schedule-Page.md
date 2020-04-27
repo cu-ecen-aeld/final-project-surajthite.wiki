@@ -33,13 +33,13 @@ Please use these status icons for the status column:
 |              | :heavy_check_mark:   | Sankalp             | [ MAX30102 Heart rate sensor datasheet study for application development and Testing of the sensor.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/2#issue-598670785) |
 | Sprint 2     | :heavy_check_mark:  | Saket              | [MQTT Application Development](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3#issue-598667978) |
 |              |  :heavy_check_mark:  | Saket              | [Web Server Application](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/3#issue-598667978) |
-| Sprint 3     |  :heavy_plus_sign:   | Suraj              | [Integration of sensor binary with mqtt  python script](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
-|     |  :heavy_plus_sign:   | Suraj              | [Build up a backup file in case of network failure](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
-|     |  :heavy_plus_sign:   | Suraj              | [Run POST test on startup](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
-| Sprint 3     |  :heavy_plus_sign:   | Sankalp            | [Heart Rate sensor application development. (Follow-on task from sprint-2)](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
-|              |  :heavy_plus_sign:   | Sankalp            | [ Application Interface between MQTT Client and a file having sensor data.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
-|              |  :heavy_plus_sign:   | Sankalp            | [Adding Time-stamp to the sensor data.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
-|              |  :heavy_plus_sign:   | Sankalp            | [Client-Server Integration](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
-| Sprint 3     | :heavy_plus_sign:   | Saket              | [MQTT Application Development to accept Sensor Values](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
-|              |  :heavy_plus_sign:   | Saket              | [Services Initializing in boot up](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
-|              |  :heavy_plus_sign:   | Saket              | [Finishing up Webpage](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+| Sprint 3     |  :heavy_check_mark:    | Suraj              | [Integration of sensor binary with mqtt  python script](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
+|     |  :heavy_check_mark:    | Suraj              | [Build up a backup file in case of network failure](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
+|     |  :heavy_check_mark:    | Suraj              | [Run POST test on startup](https://github.com/cu-ecen-5013/final-project-surajthite/issues/7#issue-602882418) |
+| Sprint 3     |  :heavy_check_mark:    | Sankalp            | [Heart Rate sensor application development. (Follow-on task from sprint-2)](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
+|              |  :heavy_check_mark:    | Sankalp            | [ Application Interface between MQTT Client and a file having sensor data.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
+|              |  :heavy_check_mark:    | Sankalp            | [Adding Time-stamp to the sensor data.](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
+|              |  :heavy_check_mark:    | Sankalp            | [Client-Server Integration](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
+| Sprint 3     | :heavy_check_mark:    | Saket              | [MQTT Application Development to accept Sensor Values](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+|              |  :heavy_check_mark:    | Saket              | [Services Initializing in boot up](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+|              |  :heavy_check_mark:    | Saket              | [Finishing up Webpage](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
