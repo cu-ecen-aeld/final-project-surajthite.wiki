@@ -42,6 +42,6 @@ Please use these status icons for the status column:
 |              |  :heavy_check_mark:    | Sankalp            | [Daemonise the Process](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
 |              |  :heavy_check_mark:    | Sankalp            | [Client-Server Integration](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
 |              |  :heavy_check_mark:    | Sankalp            | [Network Down Backup Script](https://github.com/cu-ecen-5013/final-project-Sankalppund/issues/3#issue-602942114) |
-| Sprint 3     | :heavy_check_mark:    | Saket              | [MQTT Application Development to accept Sensor Values](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
-|              |  :heavy_check_mark:    | Saket              | [Services Initializing in boot up](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
-|              |  :heavy_check_mark:    | Saket              | [Finishing up Webpage](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+| Sprint 3     | :heavy_check_mark:    | Saket              | [Development of MQTT application code to accept values of both the temperature and humidity sensor values](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+|              |  :heavy_check_mark:    | Saket              | [Boot up functionality](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
+|              |  :heavy_check_mark:    | Saket              | [Finishing up the remaining part of the Web page to pull up temperature and humidity data from the database](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/issues/4#issue-602936622) |
