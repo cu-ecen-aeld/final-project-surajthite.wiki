@@ -60,6 +60,10 @@ The  new content which we plan to cover with our assignment are as follows:
 # Shared Material
 Currently we are not sharing any material with the class (no material being used from previous courses) but we plan to share with the class in the future (By chance if we use any material from previous classes, will share here).
 
+[Setting up Buildroot for raspberry pi ](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+
+[RPi Hardware Hints ](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
+
 # Source Code Organization
 
 [Project Overview Wiki Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Overview)
