@@ -20,7 +20,7 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Setting up the BUildroot for Raspberry Pi.
+* Setting up the Buildroot for Raspberry Pi.
 * Implementation of I2C driver for supporting TMP102 sensor.
 * Running POST test at system boot up.
 * Implementing paho-mqtt for mqtt support over python. 
