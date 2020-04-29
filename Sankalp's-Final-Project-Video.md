@@ -1,5 +1,5 @@
 # Overview
-This page provides an overview of Sankalp Pund's contribution to the AESD Final Project "Remote Health Monitoring System"
+This page provides an overview of Sankalp Pund's contribution to the AESD Final Project **"Remote Health Monitoring System"**
 
 # Video Outline
 See <TODO: insert link to video>
