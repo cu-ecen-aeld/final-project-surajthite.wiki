@@ -2,7 +2,7 @@
 This page provides an overview of Sankalp Pund's contribution to the AESD Final Project **"Remote Health Monitoring System"**
 
 # Video Outline
-See <TODO: insert link to video>
+The demo video can be seen at this [link.](https://drive.google.com/file/d/1CTG4QnZP4kELX7kEHjDFMeR6mf4eT_-P/view?ts=5eaa49b0)
 
 The video demonstrates:
 
