@@ -97,3 +97,6 @@ Role: Setting up of buildroot,receiving data over mqtt from both clients over wi
 
 # Schedule Page
 Project Schedule Page : [Schedule Page](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Project-Schedule-Page)
+
+# Student Demo Videos
+
