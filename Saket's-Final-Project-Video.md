@@ -2,7 +2,7 @@
 The project 'Remote Health Monitoring System' aims at giving an ability to health professionals to access data of the ICU room remotely. This page provides an overview to Saket Penurkar's contribution to the AESD final Project - [Remote Health Monitoring System](https://github.com/cu-ecen-5013/final-project-SaketPenurkar/blob/master/README.md)
 
 # Video Outline
-Please follow the link for the demonstration video:
+Please follow the link for the demonstration video:  [Saket's Demo Video](https://drive.google.com/file/d/1CsFZARBaa4uC4wrSXoa8kLt6IJe5aSVq/view?ts=5eaa4d52)
 
 The video demonstrates:
 * Using NGINX server on Raspberry Pi to host data
