@@ -100,3 +100,8 @@ Project Schedule Page : [Schedule Page](https://github.com/cu-ecen-5013/final-pr
 
 # Student Demo Videos
 
+[Saket Penurkar](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Saket's-Final-Project-Video)
+
+[Suraj Thite](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Suraj's-Final-Project-Video)
+
+[Sankalp Pund](https://github.com/cu-ecen-5013/final-project-surajthite/wiki/Sankalp's-Final-Project-Video)
