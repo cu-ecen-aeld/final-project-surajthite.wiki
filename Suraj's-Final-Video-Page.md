@@ -4,7 +4,7 @@ This page provides an overview of Suraj Thite's contribution of the AESD Final P
 
 # Video Outline
 
-Please refer to my demonstration video [here.](www.google.com)
+Please refer to my demonstration video [here.](https://drive.google.com/file/d/1CXrUokxGxfrhp-_e3X4I4paXFnnc6Ww-/view?usp=sharing)
 
 The video demonstrates:
 * Integration of TMP102 with I2C
